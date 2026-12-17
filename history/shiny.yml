@@ -1,7 +1,7 @@
 url: https://shiny.elic.ucl.ac.be
-status: up
-code: 200
-responseTime: 11878
-lastUpdated: 2026-12-17T03:11:55.660Z
+status: down
+code: 503
+responseTime: 399
+lastUpdated: 2026-12-17T09:40:10.374Z
 startTime: 2025-06-26T19:33:39.510Z
 generator: Upptime <https://github.com/upptime/upptime>
